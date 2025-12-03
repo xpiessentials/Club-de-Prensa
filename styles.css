@@ -1,0 +1,51 @@
+body, html {
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+    font-family: Arial, sans-serif;
+    background: #000;
+}
+#colorExplosion {
+    position: fixed;
+    inset: 0;
+    z-index: -1;
+}
+.wrap { width: 100%; max-width: 420px; margin: 60px auto; }
+.product-card {
+    background: rgba(255,255,255,0.1);
+    border-radius: 18px;
+    padding: 20px;
+    backdrop-filter: blur(12px);
+    box-shadow: 0 8px 30px rgba(255,255,255,0.2);
+}
+.carousel {
+    width: 320px;
+    height: 220px;
+    position: relative;
+    margin: auto;
+    transform-style: preserve-3d;
+    transform: perspective(900px);
+    transition: transform 1s cubic-bezier(.2,.8,.2,1);
+}
+.carousel img {
+    width: 180px;
+    height: 130px;
+    border-radius: 12px;
+    position: absolute;
+    left: 70px;
+    top: 40px;
+    cursor: pointer;
+    transition: transform 0.8s;
+}
+.card-body { text-align: center; color: white; }
+.desc { color: #ddd; font-size: 14px; }
+.add-cart {
+    margin-top: 10px;
+    padding: 12px 16px;
+    border: 0;
+    border-radius: 12px;
+    cursor: pointer;
+    font-weight: 700;
+    color: white;
+    background: linear-gradient(90deg, #4f46e5, #06b6d4);
+}
